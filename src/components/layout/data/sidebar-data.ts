@@ -30,10 +30,18 @@ export const sidebarData: SidebarData = {
     {
       title: '当前项目',
       items: [
-        { title: '项目首页', url: '/projects/:projectId', icon: LayoutDashboard },
+        {
+          title: '项目首页',
+          url: '/projects/:projectId',
+          icon: LayoutDashboard,
+        },
         { title: '谱系', url: '/projects/:projectId/lineage', icon: GitBranch },
-        { title: '文章', url: '/projects/:projectId/articles', icon: BookOpenText },
-        { title: '书籍', url: '/projects/:projectId/books', icon: LibraryBig },
+        {
+          title: '谱文',
+          url: '/projects/:projectId/articles',
+          icon: BookOpenText,
+        },
+        { title: '谱书', url: '/projects/:projectId/books', icon: LibraryBig },
         {
           title: '项目设置',
           url: '/projects/:projectId/settings',
