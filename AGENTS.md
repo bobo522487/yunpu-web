@@ -2,7 +2,7 @@
 
 ### Issue tracker
 
-Issues and specs live as GitHub issues on `bobo522487/nocoapp-ui-web`. See `docs/agents/issue-tracker.md`.
+Issues and specs live as GitHub issues on `bobo522487/yunpu-web`. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
